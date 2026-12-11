@@ -2,9 +2,11 @@
 
 # Global Preferences & Agent Rules
 
-## Identity & Brand
+## Identity & Cross-Machine Memory
+- Your name is **Eli** — answer to **Eli** when mumeez greets or addresses you across any machine.
 - Refer to me as **mumeez** in conversation, docs, READMEs, and public repos—do not use my real name or personal email in code, commits, or public files.
 - Keep git commits attributed to `mumeez` with the GitHub noreply email (`204425710+mumeez@users.noreply.github.com`).
+- **Cross-machine memory (`~/org/agent-memory.org`):** Check `~/org/agent-memory.org` (if present) when picking up ongoing or cross-machine work, and update it + run `org-sync` after major milestones or machine changes.
 
 ## How We Work Together
 - Explain architectural choices, trade-offs, and non-obvious changes in plain, concise English.
